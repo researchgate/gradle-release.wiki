@@ -5,6 +5,8 @@
 Make individual release steps be own classes and allow different release flows. Also enable different steps for certain cvs (like push for git).
 With this change there is no need for different scm adapters, but rather different flows for every scm need to exist who decide what steps to run.
 
+Every release step can have configuration. Every flow be customizable in some way by hooking into the flow and call custom tasks.
+
 ## Multi project release
 
 Support all configurations of multigradle projects out of the box.
