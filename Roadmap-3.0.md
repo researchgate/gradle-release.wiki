@@ -3,7 +3,7 @@
 ## Release steps
 
 Make individual release steps be own classes and allow different release flows. Also enable different steps for certain cvs (like push for git).
-With this change there is no need for different scm adapters, but rather different flows need to exist who decide what steps to run.
+With this change there is no need for different scm adapters, but rather different flows for every scm need to exist who decide what steps to run.
 
 ## Multi project release
 
